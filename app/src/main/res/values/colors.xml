@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2B6CB0</color>
+    <color name="primary_dark">#1E4E8C</color>
+    <color name="bg_page">#F5F7FA</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="text_primary">#1A202C</color>
+    <color name="text_secondary">#718096</color>
+    <color name="divider">#E2E8F0</color>
+    <color name="status_ok">#2F855A</color>
+    <color name="status_warn">#C05621</color>
+
+    <!-- Capsule color stages (every 10 min) -->
+    <color name="capsule_stage_0">#CC1E293B</color>
+    <color name="capsule_stage_1">#CC1D4ED8</color>
+    <color name="capsule_stage_2">#CCB45309</color>
+    <color name="capsule_stage_3">#CCB91C1C</color>
+</resources>
