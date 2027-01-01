@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">知止</string>
+    <string name="accessibility_service_label">知止 · 视频 App 检测</string>
+    <string name="accessibility_service_desc">用于检测你何时打开或离开指定的视频 App，以便弹出“进来干什么？”填写页并显示计时胶囊。不读取屏幕内容，不锁屏。</string>
+</resources>
